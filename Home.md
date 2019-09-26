@@ -44,14 +44,22 @@ docker run -it --publish 6080:8080 --name dnsApp --rm dns-ep
 ```
 
 # Usage
+```bash
+URL: http://localhost:8080/getLoc
 
+POST Method 
+Input JSON
+Example: {"x":"123.12","y":"456.56","z":"789.89","vel":"20.0"}
+```
 
 # North Star 
-- Rate limiting per client on the basis of HTTP client IP address
-- Rate limitting for particular methods
-- Allow runtime rate limit configuration
+- Add monitoring using Prometheus and Grafana
+- DNS serving multiple sectors at once
+- Identification of HTTP client and serve as per their requirements
+- Provide backword compatibility when upgrading logic
 
 # License
 MIT License
+
 
 
